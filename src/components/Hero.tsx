@@ -5,24 +5,29 @@ import { useState, useEffect } from "react";
 
 const screenshots = [
   {
-    src: "/screenshot-pitchpipe.png",
+    src: "/screenshot-pitchpipe.webp",
     alt: "Pocket Pitch — Pitch Pipe screen",
     label: "Pitch Pipe",
   },
   {
-    src: "/screenshot-piano.png",
+    src: "/screenshot-piano.webp",
     alt: "Pocket Pitch — Piano keyboard",
     label: "Piano",
   },
   {
-    src: "/screenshot-tuner.png",
+    src: "/screenshot-tuner.webp",
     alt: "Pocket Pitch — Vocal tuner",
     label: "Tuner",
   },
   {
-    src: "/screenshot-warmup.png",
+    src: "/screenshot-warmup.webp",
     alt: "Pocket Pitch — Vocal warmups",
     label: "Warmups",
+  },
+  {
+    src: "/screenshot-practice.webp",
+    alt: "Pocket Pitch — Ear training practice",
+    label: "Practice",
   },
 ];
 
@@ -119,7 +124,7 @@ export default function Hero() {
                 ))}
               </div>
               <span className="text-sm font-medium">
-                4.6 stars from 1,954 ratings
+                4.6 stars from 2,111 ratings
               </span>
             </div>
           </div>

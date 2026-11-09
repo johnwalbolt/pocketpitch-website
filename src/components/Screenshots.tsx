@@ -2,24 +2,29 @@ import Image from "next/image";
 
 const screenshots = [
   {
-    src: "/screenshot-pitchpipe.png",
+    src: "/screenshot-pitchpipe.webp",
     alt: "Pocket Pitch — Pitch Pipe screen showing chromatic pitch circle",
     label: "Pitch Pipe",
   },
   {
-    src: "/screenshot-piano.png",
+    src: "/screenshot-piano.webp",
     alt: "Pocket Pitch — Piano keyboard for playing notes and chords",
     label: "Piano",
   },
   {
-    src: "/screenshot-tuner.png",
+    src: "/screenshot-tuner.webp",
     alt: "Pocket Pitch — Vocal tuner detecting pitch in real-time",
     label: "Tuner",
   },
   {
-    src: "/screenshot-warmup.png",
+    src: "/screenshot-warmup.webp",
     alt: "Pocket Pitch — Vocal warmup exercises with scale and tempo controls",
     label: "Warmups",
+  },
+  {
+    src: "/screenshot-practice.webp",
+    alt: "Pocket Pitch — Note-reading practice with an on-screen piano",
+    label: "Practice",
   },
 ];
 
@@ -40,7 +45,7 @@ export default function Screenshots() {
           </p>
         </div>
 
-        <div className="mt-16 grid grid-cols-2 gap-6 md:grid-cols-4 md:gap-8">
+        <div className="mt-16 grid grid-cols-2 gap-6 md:grid-cols-5 md:gap-8">
           {screenshots.map((shot) => (
             <div key={shot.label} className="flex flex-col items-center gap-4">
               <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lg shadow-slate-200/50 transition-transform hover:scale-[1.02]">
